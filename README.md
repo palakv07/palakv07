@@ -1,5 +1,4 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
-<div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Palak%20Verma&fontSize=72&fontColor=00F5D4&animation=twinkling&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Problem%20Solver&descSize=20&descAlignY=62&descColor=C9D1D9"/>
 </p>
@@ -15,28 +14,6 @@
   <img src="https://img.shields.io/github/followers/palakv07?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29"/>
   <img src="https://img.shields.io/badge/status-building-00F5D4?style=for-the-badge&labelColor=0f0c29"/>
 </p>
-
----
-
-## 🖥️ `~/palak` — terminal
-
-```bash
-palak@dev:~$ neofetch
-
-  ┌──────────────────────────────────────────────┐
-  │  👩‍💻  NAME        Palak Verma                  │
-  │  🎓  DEGREE      BE · Computer Science Eng.    │
-  │  ⚡  FOCUS       Full-stack AI/ML applications │
-  │  🧠  LEARNING    DSA · Advanced Java · React   │
-  │                  Backend · System Design       │
-  │  🏆  HACKATHONS  Solo builder                  │
-  │  🎯  MOTTO       Idea → Working → Deployed     │
-  └──────────────────────────────────────────────┘
-
-palak@dev:~$ _
-```
-
----
 
 ## 🧰 Tech Arsenal
 
@@ -154,6 +131,7 @@ flowchart LR
 
 | Skill | Progress |
 |---|---|
+<div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 | 🧮 Data Structures & Algorithms | ![](https://geps.dev/progress/70?dangerColor=00F5D4&warningColor=00F5D4&successColor=00F5D4) |
 | ☕ Advanced Java | ![](https://geps.dev/progress/60?dangerColor=8E75B2&warningColor=8E75B2&successColor=8E75B2) |
 | ⚛️ React | ![](https://geps.dev/progress/65?dangerColor=61DAFB&warningColor=61DAFB&successColor=61DAFB) |
