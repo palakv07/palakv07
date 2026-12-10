@@ -1,4 +1,5 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
+<div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Palak%20Verma&fontSize=72&fontColor=00F5D4&animation=twinkling&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Problem%20Solver&descSize=20&descAlignY=62&descColor=C9D1D9"/>
 </p>
