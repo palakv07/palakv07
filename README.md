@@ -132,6 +132,7 @@ flowchart LR
 | Skill | Progress |
 |---|---|
 <div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
+
 | 🧮 Data Structures & Algorithms | ![](https://geps.dev/progress/70?dangerColor=00F5D4&warningColor=00F5D4&successColor=00F5D4) |
 | ☕ Advanced Java | ![](https://geps.dev/progress/60?dangerColor=8E75B2&warningColor=8E75B2&successColor=8E75B2) |
 | ⚛️ React | ![](https://geps.dev/progress/65?dangerColor=61DAFB&warningColor=61DAFB&successColor=61DAFB) |
