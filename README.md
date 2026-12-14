@@ -1,231 +1,60 @@
- <!-- ═══════════════════════ HERO ═══════════════════════ -->
+<!-- ═══════════════ HEADER ═══════════════ -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=300&section=header&text=Palak%20Verma&fontSize=70&fontColor=00F5D4&animation=twinkling&fontAlignY=38&desc=CSE%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Solo%20Builder&descSize=18&descAlignY=58&descColor=C9D1D9"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/palakv07">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=800&color=00F5D4&center=true&vCenter=true&width=720&height=45&lines=%24+whoami+%E2%86%92+palakv07;%24+building+AI-powered+full-stack+apps;%24+grinding+DSA+%7C+shipping+at+hackathons;%24+always+leveling+up+%E2%80%94+System+Design+%7C+Adv.+Java+%7C+React"/>
+  </a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:171044,70:302B63,100:00D4FF&text=PALAK%20VERMA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20%26%20ML%20%7C%20BUILDER&descSize=16&descAlignY=60&animation=twinkling&stroke=00F5D4&strokeWidth=1" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=600&color=00F5D4&center=true&vCenter=true&width=700&height=55&lines=Building+ideas+into+real+products.;Exploring+AI%2FML+and+Full+Stack+Development.;Turning+complex+problems+into+simple+solutions.;Learning.+Building.+Breaking.+Improving." />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=palakv07&label=PROFILE+VIEWS&color=00F5D4&style=for-the-badge&labelColor=080B18" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/palakv07?label=FOLLOWERS&style=for-the-badge&color=302B63&labelColor=080B18&logo=github" />
-&nbsp;
-<img src="https://img.shields.io/badge/STATUS-BUILDING-00F5D4?style=for-the-badge&labelColor=080B18" />
-
-<br/><br/>
-
-### `> Engineering the future, one project at a time.`
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=palakv07&label=PROFILE%20VIEWS&color=00f5d4&style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/github/followers/palakv07?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/status-building-00F5D4?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/mode-hacker-00F5D4?style=for-the-badge&labelColor=0f0c29"/>
+</p>
 
 ---
 
-## ◈ 01 — Beyond the Code
+### `> ./tech_arsenal.sh`
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,mysql,react,vite,tailwind,nodejs,fastapi,pytorch,git,github,vscode,vercel&theme=dark" />
+</p>
 
-### Hello, World! I'm Palak.
-
-I'm a Computer Science Engineering student passionate about building intelligent applications and solving real-world problems through technology.
-
-- Building AI-powered full-stack applications.
-- Exploring Machine Learning and Computer Vision.
-- Practicing DSA and problem-solving.
-- Experimenting with APIs, databases and system architecture.
-- Turning hackathon ideas into working products.
-
-**Current focus:** Advanced Java · React · System Design · AI/ML
-
-</td>
-<td width="42%" align="center" valign="middle">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=palakv07&show_icons=true&hide_border=true&bg_color=080B18&title_color=00F5D4&icon_color=8E75B2&text_color=C9D1D9&ring_color=00F5D4" />
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+</p>
 
 ---
 
-## ◈ 02 — Technology Universe
+### `> featured_project: AI StudyMate`
 
-<div align="center">
+> **AI-powered LeetCode coach** — turns random grinding into a structured, personalized study plan.
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,js,mysql,html,css&theme=dark" />
-
-### Frontend & Backend
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,fastapi&theme=dark" />
-
-### AI / ML & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=pytorch,git,github,vscode,vercel,jupyter&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Computer_Vision-Exploring-5C3EE8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Machine_Learning-Exploring-102230?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST_APIs-Development-02569B?style=for-the-badge" />
-
-</div>
-
----
-
-## ◈ 03 — Featured Creation
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:111827,50:302B63,100:0F172A&text=AI%20STUDYMATE&fontSize=34&fontColor=00F5D4&fontAlignY=55&animation=fadeIn" />
-
-### AI-powered personalized LeetCode coach
-
-**Stop random grinding. Start strategic problem-solving.**
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◇ The Experience
-
-- Tracks solved LeetCode problems.
-- Identifies weak DSA topics.
-- Generates AI-powered problem recommendations.
-- Organizes personalized coding schedules.
-- Integrates productivity tools.
-- Visualizes learning progress.
-
-</td>
-<td width="50%" valign="top">
-
-### ◇ Technology Behind It
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,python,google&theme=dark" />
-
-<br/><br/>
-
-![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Google APIs](https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square&logo=google&logoColor=white)
-![Coral SQL](https://img.shields.io/badge/Coral_SQL-4B5563?style=flat-square)
-
-<br/><br/>
-
-<a href="https://github.com/palakv07/StudyMate">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-StudyMate-00F5D4?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-### ◇ System Architecture
+<p align="center">
+  <a href="https://github.com/palakv07/StudyMate">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=palakv07&repo=StudyMate&theme=dark&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9&bg_color=0f0c29&hide_border=true" />
+  </a>
+</p>
 
 ```mermaid
-flowchart TB
-    A(["LEARNER"]) --> B["React Frontend"]
-    B --> C["FastAPI Backend"]
+flowchart LR
+    U([👩‍💻 Learner]) --> F[⚛️ React]
+    F -->|REST| B[⚡ FastAPI]
+    B --> L[(LeetCode)]
+    B --> D[(Coral SQL)]
+    B --> G{{✨ Gemini}}
+    G -->|weak topics + recs| B
+    B --> P[📅 Google APIs]
+    B -->|plan| F
+    F --> U
 
-    C --> D[("LeetCode Data")]
-    C --> E[("Coral SQL")]
-    C --> F{{"Gemini AI"}}
-
-    F --> G["Weak Topic Detection"]
-    F --> H["Smart Recommendations"]
-
-    G --> I["Personalized Study Plan"]
-    H --> I
-
-    I --> J["Google APIs / Scheduling"]
-    J --> B
-
-    style A fill:#302B63,stroke:#00F5D4,color:#fff
-    style B fill:#111827,stroke:#61DAFB,color:#fff
-    style C fill:#102F35,stroke:#00F5D4,color:#fff
-    style F fill:#49356D,stroke:#BFA2FF,color:#fff
-    style I fill:#123C3C,stroke:#00F5D4,color:#fff
-```
-
----
-
-## ◈ 04 — GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=palakv07&show_icons=true&hide_border=true&bg_color=080B18&title_color=00F5D4&icon_color=8E75B2&text_color=FFFFFF" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=palakv07&theme=transparent&hide_border=true&background=080B18&ring=00F5D4&fire=8E75B2&currStreakLabel=00F5D4&sideLabels=FFFFFF&dates=9CA3AF" />
-
-<br/><br/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakv07&layout=compact&hide_border=true&bg_color=080B18&title_color=00F5D4&text_color=FFFFFF" />
-
-</div>
-
----
-
-## ◈ 05 — Contribution Matrix
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/palakv07/palakv07/gh-pages/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
-
-*Every contribution moves the journey forward.*
-
-</div>
-
----
-
-## ◈ 06 — Currently Leveling Up
-
-<div align="center">
-
-| Skill | Progress |
-| :--- | :--- |
-| Data Structures & Algorithms | ![](https://geps.dev/progress/70?dangerColor=00F5D4&warningColor=00F5D4&successColor=00F5D4) |
-| Advanced Java | ![](https://geps.dev/progress/60?dangerColor=8E75B2&warningColor=8E75B2&successColor=8E75B2) |
-| React | ![](https://geps.dev/progress/65?dangerColor=61DAFB&warningColor=61DAFB&successColor=61DAFB) |
-| System Design | ![](https://geps.dev/progress/40?dangerColor=FF6B6B&warningColor=FF6B6B&successColor=FF6B6B) |
-
-<br/>
-
-<a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design">
-<img width="130" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 First Design Badge" />
-</a>
-
-</div>
-
----
-
-## ◈ 07 — Connect With Me
-
-<div align="center">
-
-<a href="https://portfolio-two-mu-68.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-080B18?style=for-the-badge&logo=vercel&logoColor=00F5D4"/>
-</a>
-<a href="https://www.linkedin.com/in/palak-verma-72b2592a4/">
-<img src="https://img.shields.io/badge/LINKEDIN-080B18?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="https://leetcode.com/u/palakv_07/">
-<img src="https://img.shields.io/badge/LEETCODE-080B18?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-</a>
-<a href="https://github.com/palakv07">
-<img src="https://img.shields.io/badge/GITHUB-080B18?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-
-<br/><br/>
-
-### `> Let's build something extraordinary.`
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:050816,50:302B63,100:00D4FF" />
-
-</div>
+    style G fill:#8E75B2,stroke:#fff,color:#fff
+    style B fill:#009688,stroke:#fff,color:#fff
+    style F fill:#20232A,stroke:#61DAFB,color:#61DAFB
