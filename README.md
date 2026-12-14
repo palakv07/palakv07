@@ -101,22 +101,6 @@ flowchart LR
   <img src="https://streak-stats.demolab.com?user=palakv07&theme=tokyonight&hide_border=true&background=0f0c29&ring=00F5D4&fire=8E75B2&currStreakLabel=00F5D4"/>
 </p>
 
-### 🧩 LeetCode
-
-<p align="center">
-  <a href="https://leetcode.com/u/palakv_07/">
-    <img src="https://leetcard.jacoblin.cool/palakv_07?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
-  </a>
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=palakv07&theme=tokyo-night&hide_border=true&area=true&bg_color=0f0c29&color=00F5D4&line=8E75B2&point=FFFFFF"/>
-</p>
-
----
-
 ## 🐍 Contribution Snake
 
 <p align="center">
