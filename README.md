@@ -90,17 +90,6 @@ flowchart LR
 
 ---
 
-## 📊 Live Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=palakv07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00F5D4&icon_color=8E75B2&include_all_commits=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakv07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00F5D4"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=palakv07&theme=tokyonight&hide_border=true&background=0f0c29&ring=00F5D4&fire=8E75B2&currStreakLabel=00F5D4"/>
-</p>
-
 ## 🐍 Contribution Snake
 
 <p align="center">
