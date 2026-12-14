@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=300&section=header&text=Palak%20Verma&fontSize=70&fontColor=00F5D4&animation=twinkling&fontAlignY=38&desc=CSE%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Solo%20Builder&descSize=18&descAlignY=58&descColor=C9D1D9"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=320&section=header&text=Palak%20Verma&fontSize=72&fontColor=00F5D4&animation=twinkling&fontAlignY=36&desc=CSE%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Solo%20Builder&descSize=18&descAlignY=56&descColor=C9D1D9"/>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://github.com/palakv07/StudyMate">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=palakv07&repo=StudyMate&theme=dark&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9&bg_color=0f0c29&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=palakv07&repo=StudyMate&theme=dark&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9&bg_color=0f0c29&hide_border=true" width="400"/>
   </a>
 </p>
 
