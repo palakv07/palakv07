@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/status-building-00F5D4?style=for-the-badge&labelColor=0f0c29"/>
 </p>
 
-## 🧰 Tech Arsenal
+##  Tech Arsenal
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,js,html,css,mysql&theme=dark"/>
@@ -35,7 +35,7 @@
 
 ---
 
-## 🐍 Contribution Snake
+##  Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/palakv07/palakv07/gh-pages/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
@@ -45,15 +45,14 @@
 
 ---
 
-## 🎯 Currently Levelling Up
 
-| Skill | Progress |
+## Badges
 |---|---|
 <div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 
 ---
 
-## 🌐 Let's Connect
+##  Let's Connect
 
 <p align="center">
   <a href="https://portfolio-two-mu-68.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
