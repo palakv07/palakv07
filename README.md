@@ -41,13 +41,12 @@
   <img src="https://raw.githubusercontent.com/palakv07/palakv07/gh-pages/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
 
-<p align="center"><i>Every green square is another step forward 🌱</i></p>
+<p align="center"><i>Every green square is another step forward </i></p>
 
 ---
 
 
 ## Badges
-|---|---|
 <div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 
 ---
