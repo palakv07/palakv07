@@ -40,9 +40,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/palakv07/palakv07/gh-pages/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
-
-<p align="center"><i>Every green square is another step forward </i></p>
-
 ---
 
 
