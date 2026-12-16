@@ -35,61 +35,6 @@
 
 ---
 
-## 🚀 Featured Project — AI StudyMate
-
-> **An AI-powered LeetCode coach** that turns random grinding into a structured, personalized study plan.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ What it does
-- 📊 Tracks solved LeetCode problems
-- 🔍 Detects weak DSA topics
-- 🤖 AI-recommended next problems
-- 📅 Schedules coding sessions
-- 🔗 Integrates with productivity tools
-- 📈 Progress insights
-
-</td>
-<td width="50%" valign="top">
-
-### 🛠️ Built with
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Google APIs](https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square&logo=google&logoColor=white)
-![Coral SQL](https://img.shields.io/badge/Coral_SQL-4B5563?style=flat-square)
-
-<br/>
-
-[![Repo](https://img.shields.io/badge/View_Repository-StudyMate-00F5D4?style=for-the-badge&logo=github&logoColor=black)](https://github.com/palakv07/StudyMate)
-
-</td>
-</tr>
-</table>
-
-### 🧬 How it works (live-rendered by GitHub)
-
-```mermaid
-flowchart LR
-    U([👩‍💻 Learner]) --> F[⚛️ React Frontend]
-    F -->|REST| B[⚡ FastAPI Backend]
-    B --> L[(LeetCode Data)]
-    B --> D[(Coral SQL)]
-    B --> G{{✨ Gemini AI}}
-    G -->|weak topics + recommendations| B
-    B --> P[📅 Google APIs<br/>scheduling]
-    B -->|personalized plan| F
-    F --> U
-
-    style G fill:#8E75B2,stroke:#fff,color:#fff
-    style B fill:#009688,stroke:#fff,color:#fff
-    style F fill:#20232A,stroke:#61DAFB,color:#61DAFB
-```
-
----
-
 ## 🐍 Contribution Snake
 
 <p align="center">
@@ -105,11 +50,6 @@ flowchart LR
 | Skill | Progress |
 |---|---|
 <div><a href="https://cloud.layer5.io/user/62fcb021-aa28-4dd9-a0bf-870034c7bd1d?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
-
-| 🧮 Data Structures & Algorithms | ![](https://geps.dev/progress/70?dangerColor=00F5D4&warningColor=00F5D4&successColor=00F5D4) |
-| ☕ Advanced Java | ![](https://geps.dev/progress/60?dangerColor=8E75B2&warningColor=8E75B2&successColor=8E75B2) |
-| ⚛️ React | ![](https://geps.dev/progress/65?dangerColor=61DAFB&warningColor=61DAFB&successColor=61DAFB) |
-| 🏗️ System Design | ![](https://geps.dev/progress/40?dangerColor=FF6B6B&warningColor=FF6B6B&successColor=FF6B6B) |
 
 ---
 
