@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/status-building-00F5D4?style=for-the-badge&labelColor=0f0c29"/>
 </p>
 
-##  Tech Arsenal
+##  Techstack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,js,html,css,mysql&theme=dark"/>
